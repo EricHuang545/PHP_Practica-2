@@ -1,0 +1,25 @@
+.jugador1, .jugador2 {
+    display: inline-block;
+    width: 49%;
+    text-align: center;
+}
+
+.titulo{
+    width: 100%;
+    text-align: center;
+}
+
+.cuadro{
+    width: 50%;
+    background-color: rgb(227, 227, 227);
+    display: inline-block;
+    text-align: left;
+    border:solid 1px black;
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+
+.ronda{
+    width: 100%;
+    text-align: center;
+}
